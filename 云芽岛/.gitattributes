@@ -1,0 +1,10 @@
+*.js text eol=lf
+*.cjs text eol=lf
+*.html text eol=lf
+*.lua text eol=lf
+*.py text eol=lf
+*.blend binary
+*.aseprite binary
+*.zip binary
+*.gif binary
+*.png binary

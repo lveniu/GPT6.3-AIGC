@@ -1,0 +1,16 @@
+*.lnk
+*.blend[0-9]*
+__pycache__/
+node_modules/
+/work/cloudbud/before-star-*.json
+/work/cloudbud/check-lively.py
+/work/cloudbud/v1/
+/work/cloudbud/v2/
+/work/cloudbud/wall-frames/
+/work/cloudbud/lively-cloudbud/
+/work/cloudbud/detail/*.blend
+/work/cloudbud/detail/*.aseprite
+/work/cloudbud/detail/render.png
+/work/cloudbud/*.png
+!/work/cloudbud/rotor.png
+!/work/cloudbud/sails.png
