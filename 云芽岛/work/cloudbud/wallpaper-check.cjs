@@ -11,16 +11,27 @@ const file=path.join(dest,'星鲸巡游.html');
     const page=await browser.newPage({viewport:{width:1680,height:1050}});
     const issues=[];
     page.on('pageerror',error=>{console.error(error.message);issues.push(error.message)});
-    page.on('request',request=>{if(request.url().startsWith('http'))issues.push(request.url())});
+    const requests=[];
+    page.on('request',request=>{if(request.url().startsWith('http'))requests.push(new URL(request.url()).hostname)});
     await page.goto(pathToFileURL(file).href);
+    await page.evaluate(()=>livelyPropertyListener('online',false));
     await page.waitForFunction(()=>typeof clock==='number'&&clock>.55,null,{timeout:4500});
-    assert.equal(await page.locator('body > :not(script)').count(),1);
+    assert.equal(await page.locator('canvas').count(),2);
     assert.equal(await page.evaluate(()=>localStorage.length),0);
     const stop=await page.evaluate(()=>{livelyWallpaperPlaybackChanged('{"IsPaused":true}');return clock});
     await page.waitForTimeout(350);assert.equal(await page.evaluate(()=>clock),stop);
     await page.evaluate(()=>livelyWallpaperPlaybackChanged({IsPaused:false}));
     await page.waitForFunction(previous=>clock>previous+.32,stop,{timeout:3000});
     await page.evaluate(()=>{livelyWallpaperPlaybackChanged({IsPaused:true});clock=4.6;advance(.05);paint()});
+    assert.deepEqual(requests,[]);
+    await page.evaluate(()=>{
+      livelyPropertyListener('online',true);
+      station.place={name:'云芽岛',zone:'Asia/Shanghai',lat:30,lon:120};station.source='示例';
+      station.weather={temperature_2m:12,relative_humidity_2m:68,weather_code:2,stamp:Date.UTC(2026,11,16,1,30)};
+      station.air={us_aqi:32,pm2_5:6,stamp:Date.UTC(2026,11,16,1)};
+      station.national.items=[{title:'星鲸巡游今晚出发，灯塔点亮云海',summary:'岛屿示例简讯，联网后显示中新网报道。',stamp:Date.UTC(2026,11,16,1,15)}];
+      livelyPropertyListener('season',4);
+    });
     for(const [width,height] of [[1680,1050],[1920,1080]]){
       await page.setViewportSize({width,height});
       await page.evaluate(()=>sizeScene());
@@ -35,13 +46,13 @@ const file=path.join(dest,'星鲸巡游.html');
     for(let number=0;number<48;number++){
       const encoded=await page.evaluate(()=>{
         advance(.1);paint();const frame=document.createElement('canvas');frame.width=480;frame.height=270;
-        const brush=frame.getContext('2d');brush.imageSmoothingQuality='high';brush.drawImage(canvas,0,0,480,270);
+        const brush=frame.getContext('2d');brush.imageSmoothingQuality='high';brush.drawImage(canvas,0,0,480,270);brush.drawImage(overlay,0,0,480,270);
         return frame.toDataURL().split(',')[1];
       });
       fs.writeFileSync(`wall-frames/${String(number).padStart(3,'0')}.png`,Buffer.from(encoded,'base64'));
     }
     assert(await page.evaluate(()=>hero.col!==201&&cat.row!==180&&clock-wishStart<6));
-    await page.evaluate(()=>livelyWallpaperPlaybackChanged({IsPaused:false}));
+    await page.evaluate(()=>{livelyPropertyListener('online',false);livelyWallpaperPlaybackChanged({IsPaused:false})});
     const touch=async area=>{
       const target=await page.evaluate(area=>{
         const positions={whale:[boat.col+boat.span*.33,boat.row+boat.span*.21],cat:[left+cat.col,topEdge+cat.row-6],mill:[left+277,topEdge+90],farm:[left+243,topEdge+174]};
@@ -59,6 +70,7 @@ const file=path.join(dest,'星鲸巡游.html');
     assert(await page.evaluate(()=>state.plots[0]===1&&localStorage.length===0));
     console.log('PASS whale, cat hearts, windmill, farm, pointer petals, interaction toggle');
     assert.deepEqual(issues,[]);
-    console.log('PASS pause/resume, settings, walking, no HUD, no storage, 0 network requests, 0 page errors');
+    assert.deepEqual(requests,[]);
+    console.log('PASS pause/resume, offline mode, walking, no storage, 0 offline requests, 0 page errors');
   }finally{await browser.close()}
 })().catch(error=>{console.error(error);process.exitCode=1});

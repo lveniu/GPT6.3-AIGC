@@ -6,8 +6,23 @@
 <style>
 html,body,canvas{margin:0;width:100%;height:100%;overflow:hidden;background:#0b1535}
 canvas{display:block;image-rendering:pixelated}
+#boards{position:absolute;inset:0;background:transparent;pointer-events:none;image-rendering:auto}
+#atlas{position:absolute;left:3vw;bottom:9vh;width:min(510px,94vw);max-height:82vh;overflow:auto;box-sizing:border-box;padding:18px 20px;color:#fff6db;background:#132a43;border:3px solid #ffcc81;box-shadow:0 0 0 4px #271936,0 9px 0 3px #100f27aa,inset 0 0 0 4px #563759;font:15px 'Microsoft YaHei UI',sans-serif;user-select:none}
+#atlas header,#atlas footer{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#ffda89}
+#atlas strong{font-size:18px;letter-spacing:1px}
+#atlas section{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:13px 0;padding:12px 0;border-block:1px solid #45627a}
+#atlas section.cities{grid-template-columns:repeat(4,minmax(0,1fr))}
+#atlas button{font:inherit;min-height:34px;padding:4px;border:none;background:#203e58;color:#e5f5ff;box-shadow:inset 0 -2px #0d1d35;cursor:pointer}
+#atlas button:hover,#atlas button:focus-visible,#atlas button.current{background:#96eedb;color:#102943}
+#atlas header button,#atlas footer button{color:#ffda89;padding-inline:10px}
+#atlas footer{color:#a2eade;font-size:14px}
+#focusRing{position:fixed;width:28px;height:28px;margin:-14px;pointer-events:none;border-radius:50%;background:conic-gradient(#ffdf89 var(--fill),#18224599 0);mask:radial-gradient(circle,transparent 50%,black 52%);z-index:2}
+@media(max-width:600px){#atlas section,#atlas section.cities{grid-template-columns:repeat(3,1fr)}}
 </style>
 <canvas aria-label="灯塔星鲸在云芽岛上空游动，流星划过极光。"></canvas>
+<canvas id="boards" aria-label="气象台和云芽速报"></canvas>
+<aside id="atlas" aria-label="选择气象台位置" hidden><header><strong></strong><button type="button" id="closeAtlas">关闭 ×</button></header><section></section><footer><span></span><button type="button" id="autoPlace">自动定位 · IP</button></footer></aside>
+<div id="focusRing" hidden></div>
 <script>
 'use strict';
 const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false});
@@ -24,6 +39,8 @@ let moving=false,goal=catPath[0],step=0,catStep=0,departure=5,catDeparture=2;
 let nextShower=3,showers=true,rate=24,dim=8,ready=false,paused=false;
 let handle=0,last=0,next=0;
 __RENDERER__
+__FEED__
+__ALMANAC__
 function aurora(){
   ctx.save();ctx.globalCompositeOperation='lighter';
   const light=ctx.createLinearGradient(0,-height*.23,0,0);
@@ -42,6 +59,7 @@ function sizeScene(){
   const aspect=Math.max(1,innerWidth)/Math.max(1,innerHeight);
   height=Math.max(392,round((state.bridge?530:410)/aspect));width=round(height*aspect);
   canvas.width=width*2;canvas.height=height*2;
+  overlay.width=innerWidth;overlay.height=innerHeight;invalidateSigns();
   ctx.setTransform(2,0,0,2,0,0);ctx.imageSmoothingEnabled=false;
   left=round(width/2-(state.bridge?151:198));topEdge=round(height/2-133);
   if(ready)paint();
@@ -60,13 +78,15 @@ function paint(){
       lines.forEach((line,depth)=>{for(let index=0;index<7;index++)if(line[index]==='1')box(col+index-3,row+depth-3,1,1,depth<3?'#ffaba9':'#ee4767')});
       box(col-2,row-2,1,1,'#ffffff');
     }else if(spark.kind==='petal'){
-      fine(col,row,round(4+cos(age*10)*2),3,'#ff9fbf');fine(col+.5,row-.5,3,2,'#fff2da');
+      const colors=fallColors[station.season];
+      fine(col,row,round(4+cos(age*10)*2),3,colors[0]);fine(col+.5,row-.5,3,2,colors[1]);
     }else{
       halo(col,row,5,'#ffcf7085');twinkle(col,row,progress<.65?3:1,spark.color);
     }
   }
   ctx.globalAlpha=1;
   if(dim){ctx.globalAlpha=dim/100;box(0,0,width,height,'#050d23');ctx.globalAlpha=1}
+  drawSigns();
 }
 function scatter(col,row,kind,count){
   for(let index=0;index<count;index++){
@@ -84,8 +104,10 @@ canvas.addEventListener('mousemove',event=>{
   const [col,row]=locationInScene(event);trailTime=clock;
   scatter(col,row,'petal',1);
 });
-canvas.addEventListener('mousedown',event=>{
-  if(!ready||!interactive||paused||event.button!==0)return;
+function pressIsland(event){
+  if(!ready||!interactive||event.button!==0)return;
+  if(!atlas.hidden){atlas.hidden=true;return}
+  if(pressSign(event))return;
   const [col,row]=locationInScene(event),localCol=col-left,localRow=row-topEdge;
   const near=(place,depth,radius)=>Math.hypot(localCol-place,localRow-depth)<radius;
   if(col>=boat.col&&col<=boat.col+boat.span&&row>=boat.row&&row<=boat.row+boat.span*.46){
@@ -100,7 +122,59 @@ canvas.addEventListener('mousedown',event=>{
     if(plot>=0)state.plots[plot]=state.plots[plot]===2?1:2;
     scatter(col,row,row<height*.4||plot>=0?'star':'petal',24);
   }
+  if(paused){advance(.06);paint()}
+}
+const ring=document.querySelector('#focusRing');
+let pressedHere=false,dwell=false,hoverPoint=null,hoverFrame=0;
+function cancelHover(){
+  cancelAnimationFrame(hoverFrame);hoverPoint=null;ring.hidden=true;
+}
+function tickHover(stamp){
+  if(!hoverPoint||paused||document.hidden||!interactive||!dwell)return cancelHover();
+  const {clientX,clientY,target,start}=hoverPoint;
+  if(document.elementFromPoint(clientX,clientY)!==target)return cancelHover();
+  const elapsed=stamp-start;
+  ring.style.setProperty('--fill',Math.max(0,elapsed/15)+'%');
+  if(elapsed<1500){hoverFrame=requestAnimationFrame(tickHover);return}
+  ring.hidden=true;
+  if(target===canvas)pressIsland(hoverPoint);else target.click();
+}
+document.addEventListener('mousemove',event=>{
+  if(!dwell||!interactive||!ready||paused||event.buttons)return;
+  const {target,clientX,clientY}=event;
+  if(hoverPoint&&Math.hypot(clientX-hoverPoint.clientX,clientY-hoverPoint.clientY)<9)return;
+  cancelHover();
+  if(target===canvas){
+    const [col,row]=locationInScene(event);
+    const overBoard=signs.some(sign=>clientX>=sign.col&&clientX<sign.col+sign.screen.width&&clientY>=sign.row&&clientY<sign.row+sign.screen.height);
+    const overIsland=Math.abs(col-left-200)<162&&Math.abs(row-topEdge-135)<88;
+    const overWhale=col>=boat.col&&col<=boat.col+boat.span&&row>=boat.row&&row<boat.row+boat.span*.5;
+    if(!overBoard&&!overIsland&&!overWhale)return;
+  }else if(!target.matches('#atlas button'))return;
+  hoverPoint={clientX,clientY,target,start:performance.now(),button:0};
+  ring.style.left=clientX+'px';ring.style.top=clientY+'px';ring.hidden=false;
+  hoverFrame=requestAnimationFrame(tickHover);
 });
+document.addEventListener('mouseleave',cancelHover);
+atlas.addEventListener('click',event=>{
+  if(event.detail>0)event.stopPropagation();
+},true);
+document.addEventListener('mousedown',event=>{
+  cancelHover();
+  if(event.button!==0)return;
+  pressedHere=true;
+  if(event.target===canvas)pressIsland(event);
+  else if(event.target.matches('#atlas button'))event.target.click();
+});
+document.addEventListener('mouseup',event=>{
+  if(event.button!==0)return;
+  const missingDown=!pressedHere;pressedHere=false;
+  if(!missingDown||!interactive)return;
+  if(event.target===canvas)pressIsland(event);
+  else if(event.target.closest('#atlas button'))event.target.click();
+});
+addEventListener('blur',()=>pressedHere=false);
+canvas.addEventListener('click',event=>{if(event.detail===0)pressIsland(event)});
 function advance(elapsed){
   clock+=elapsed;
   wind+=gust*elapsed;gust=Math.max(0,gust-elapsed*1.45);
@@ -126,14 +200,17 @@ function frame(stamp){
   next=Math.max(next+1000/rate,stamp+1);paint();
 }
 function sync(){
+  cancelHover();
   cancelAnimationFrame(handle);last=next=0;
-  if(ready&&!paused&&!document.hidden)handle=requestAnimationFrame(frame);
+  if(ready&&!paused&&!document.hidden){handle=requestAnimationFrame(frame);queueIsland()}
 }
 function livelyWallpaperPlaybackChanged(data){
   paused=(typeof data==='string'?JSON.parse(data):data).IsPaused;sync();
 }
 function livelyPropertyListener(name,value){
-  if(name==='interactive')interactive=value;
+  islandPreference(name,value);
+  if(name==='interactive'){interactive=value;if(!interactive)atlas.hidden=true}
+  if(name==='dwell'){dwell=value;cancelHover()}
   if(name==='rate')rate=[15,24,30][value]??24;
   if(name==='dim')dim=clamp(Number(value),0,60);
   if(name==='showers'){showers=value;if(!showers)wishStart=-100;else nextShower=clock+3}
@@ -144,6 +221,6 @@ addEventListener('resize',sizeScene);
 document.addEventListener('visibilitychange',sync);
 Promise.all(Object.entries(sources).map(async([name,url])=>{
   const image=new Image();image.src=url;await image.decode();assets[name]=image;
-})).then(()=>{ready=true;sizeScene();sync()});
+})).then(()=>{ready=true;refreshSeason();sizeScene();sync();setInterval(syncIsland,5000)});
 </script>
 </html>
