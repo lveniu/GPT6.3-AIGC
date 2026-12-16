@@ -7,7 +7,7 @@
     <Nullable>enable</Nullable>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <AssemblyName>宝宝桌宠</AssemblyName>
-    <Version>3.0.0</Version>
+    <Version>3.1.0</Version>
     <ApplicationIcon>Art/baby.ico</ApplicationIcon>
     <PublishSingleFile>true</PublishSingleFile>
     <SelfContained>false</SelfContained>

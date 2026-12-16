@@ -17,10 +17,11 @@ sealed partial class Pet
         panel.Minutes.Text=baby.FocusMinutes.ToString();
         panel.Note.Text=baby.Note;
         panel.Tools.Click+=(_,_)=>SwitchPage(true);
-        panel.Back.Click+=(_,_)=>SwitchPage(false);
         panel.RunFocus.Click+=(_,_)=>ToggleFocus();
         panel.StopFocus.Click+=(_,_)=>CancelFocus();
         panel.SetNotice.Click+=(_,_)=>ChangeNotice();
+        panel.Minutes.KeyDown+=(_,args)=>{if(args.Key==System.Windows.Input.Key.Enter && !panel.Minutes.IsReadOnly){args.Handled=true;ToggleFocus();}};
+        foreach(var input in new[]{panel.Note,panel.Delay})input.KeyDown+=(_,args)=>{if(args.Key==System.Windows.Input.Key.Enter && !input.IsReadOnly){args.Handled=true;ChangeNotice();}};
         panel.Water.Click+=(_,_)=>ChangeInterval(true);
         panel.Stretch.Click+=(_,_)=>ChangeInterval(false);
         reminderTimer.Tick+=(_,_)=>CheckReminders(DateTime.UtcNow);
@@ -31,7 +32,9 @@ sealed partial class Pet
     {
         panel.HomeView.Visibility=tools ? Visibility.Collapsed : Visibility.Visible;
         panel.ToolsView.Visibility=tools ? Visibility.Visible : Visibility.Collapsed;
-        Navigate(tools ? 1 : 0,tools ? "专注与提醒" : "小熊宝宝",tools ? 572 : 426,false);
+        int origin=tab;
+        Navigate(tools ? 1 : 0,tools ? "专注与提醒" : "小熊宝宝",tools ? 572 : 426,false,!tools);
+        if(tools)backTo=()=>OpenTab(origin);
     }
 
     static string IntervalText(int minutes) => minutes==0 ? "关" : $"{minutes} 分钟";
@@ -43,6 +46,7 @@ sealed partial class Pet
         panel.RunFocus.Content=paused>0 ? "继续" : active ? "暂停" : "开始";
         panel.StopFocus.Content=active ? "结束" : "重置";
         panel.Today.Text=$"今日完成 {(baby.FocusDay==DateTime.Today ? baby.CompletedMinutes : 0)} 分钟";
+        panel.FocusHint.Text=$"{baby.FocusMinutes} 分钟一轮    ·    {panel.Today.Text}";
         panel.Water.Content="喝水 · "+IntervalText(baby.WaterMinutes);
         panel.Stretch.Content="起身 · "+IntervalText(baby.StretchMinutes);
         panel.SetNotice.Content=baby.Due.HasValue ? "取消提醒" : "提醒我";

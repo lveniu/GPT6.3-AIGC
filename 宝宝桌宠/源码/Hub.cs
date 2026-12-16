@@ -7,6 +7,8 @@ using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Interop;
 using System.Windows.Media;
+using System.Windows.Input;
+using System.Windows.Media.Animation;
 using System.Runtime.InteropServices;
 using Microsoft.Win32;
 using Forms=System.Windows.Forms;
@@ -41,6 +43,10 @@ sealed partial class Pet
     readonly Forms.ToolStripMenuItem passItem=new("鼠标穿透");
     bool argsStartup,dialogOpen;
     int tab;
+    bool pinned,positioned,confirmExit;
+    long confirmUntil;
+    Action? backTo;
+    Point? movedPanel;
     Action? onLeave,live;
     string Local(string name)=>Path.Combine(Path.GetDirectoryName(savePath)!,name);
     const string RunKey=@"Software\Microsoft\Windows\CurrentVersion\Run";
@@ -82,8 +88,31 @@ sealed partial class Pet
         for(int index=0;index<4;index++)
         {
             int selected=index;
-            panel.Tabs.Children.Add(KeyButton(names[selected],()=>OpenTab(selected)));
+            var button=KeyButton(names[selected],()=>OpenTab(selected));
+            button.Margin=new Thickness(0);button.Padding=new Thickness(0);
+            button.ToolTip=$"{names[selected]}  Ctrl+{selected+1}";
+            panel.Tabs.Children.Add(button);
         }
+        panel.Back.Click+=(_,_)=>GoBack();
+        panel.Avatar.Click+=(_,_)=>Wardrobe();
+        panel.Pin.Click+=(_,_)=>{
+            pinned=!pinned;
+            panel.Topmost=pinned;
+            panel.Pin.Background=pinned?Paint("#205E53"):Brushes.Transparent;
+            panel.Pin.Foreground=pinned?Brushes.White:Paint("#294640");
+            panel.Pin.ToolTip=pinned?"已置顶，点击取消置顶":"固定面板到最前方";
+        };
+        panel.TitleGroup.MouseLeftButtonDown+=(_,args)=>{
+            if(args.ClickCount==2){movedPanel=null;positioned=false;PositionPanel();return;}
+            if(args.LeftButton!=MouseButtonState.Pressed)return;
+            panel.DragMove();movedPanel=new Point(panel.Left,panel.Top);PositionPanel();
+        };
+        panel.PreviewKeyDown+=(_,args)=>{
+            if(args.Key==Key.Escape){GoBack();args.Handled=true;}
+            if(Keyboard.Modifiers==ModifierKeys.Control && args.Key>=Key.D1 && args.Key<=Key.D4){OpenTab(args.Key-Key.D1);args.Handled=true;}
+        };
+        panel.PreviewMouseDown+=(_,args)=>{if(args.ChangedButton==MouseButton.XButton1 && backTo!=null){GoBack();args.Handled=true;}};
+        panel.PreviewDragLeave+=(_,_)=>panel.DropCue.Visibility=Visibility.Collapsed;
         panel.AllowDrop=true;
         panel.PreviewDrop+=ReceiveDrop;Drop+=ReceiveDrop;
         panel.PreviewDragOver+=DragPreview;DragOver+=DragPreview;
@@ -93,6 +122,7 @@ sealed partial class Pet
     void ShutdownExtras(){UnhookClipboard();player.Close();}
     void ExtrasTick(DateTime local)
     {
+        if(confirmExit && Now>=confirmUntil)ResetExit();
         if (panel.IsVisible) live?.Invoke();
         if (local.Minute==lastMinute && local.Hour==lastHour && local.Date==lastDate) return;
         if (local.Date!=lastDate && baby.DailyPhoto) LoadOutfit();
@@ -111,44 +141,59 @@ sealed partial class Pet
     {
         switch(index){case 0:SwitchPage(false);break;case 1:Utilities();break;case 2:Growth();break;case 3:Settings();break;}
     }
+    void GoBack()
+    {
+        if(confirmExit){ResetExit();return;}
+        if(backTo==null)panel.Hide();else Guard(backTo);
+    }
+    void ResetExit(){confirmExit=false;panel.Quit.Content="退出程序";panel.Quit.Background=Brushes.Transparent;}
     void LeavePage()
     {
         var finish=onLeave;onLeave=null;live=null;finish?.Invoke();
     }
-    void Navigate(int index,string title,int height=518,bool custom=true)
+    void Navigate(int index,string title,int height=518,bool custom=true,bool root=false)
     {
-        LeavePage();tab=index;
+        LeavePage();tab=index;ResetExit();
+        backTo=root?null:()=>OpenTab(index);
+        panel.NavBar.Visibility=panel.Avatar.Visibility=root?Visibility.Visible:Visibility.Collapsed;
+        panel.Back.Visibility=root?Visibility.Collapsed:Visibility.Visible;
+        panel.TitleGroup.Margin=new Thickness(root?78:54,0,78,5);
+        panel.DropCue.Visibility=Visibility.Collapsed;
         panel.Page.Children.Clear();panel.Hint.Text="";
         if (custom) panel.HomeView.Visibility=panel.ToolsView.Visibility=Visibility.Collapsed;
         panel.Page.Visibility=custom ? Visibility.Visible : Visibility.Collapsed;
         panel.Heading.Text=title;
-        panel.Height=Math.Min(height,Area().Height);
+        panel.Height=Math.Min(root?504:Math.Max(474,height-18),Area().Height);
         panel.Viewport.ScrollToTop();
         for (int slot=0;slot<4;slot++)
         {
             var button=(Button)panel.Tabs.Children[slot];
-            button.Background=Paint(index==slot ? "#CEF0E4" : "#F6F1E7");
-            button.Foreground=Paint(index==slot ? "#155E54" : "#755F52");
+            button.Background=index==slot?Paint("#236558"):Brushes.Transparent;
+            button.Foreground=index==slot?Brushes.White:Paint("#50655D");
             button.FontWeight=index==slot ? FontWeights.Bold : FontWeights.Normal;
         }
         UpdatePanel();PositionPanel();
+        if(proofFolder==null && panel.IsVisible && SystemParameters.ClientAreaAnimation)
+            panel.Viewport.BeginAnimation(OpacityProperty,new DoubleAnimation(.72,1,TimeSpan.FromMilliseconds(115)){FillBehavior=FillBehavior.Stop});
     }
     void Notice(string text){panel.Hint.Text=text;panel.Hint.ToolTip=text;}
     T Add<T>(T element) where T:FrameworkElement {panel.Page.Children.Add(element);return element;}
-    TextBlock Label(string text,bool strong=false)=>Add(new TextBlock{Text=text,TextWrapping=TextWrapping.Wrap,FontSize=strong?14:12,FontWeight=strong?FontWeights.Bold:FontWeights.Normal,Foreground=Paint(strong?"#47342D":"#785F50"),Margin=new Thickness(3,7,3,6)});
+    TextBlock Label(string text,bool strong=false)=>Add(new TextBlock{Text=text,TextWrapping=TextWrapping.Wrap,FontSize=strong?14:12,FontWeight=strong?FontWeights.Bold:FontWeights.Normal,Foreground=Paint(strong?"#244A41":"#5A6C65"),Margin=new Thickness(3,7,3,6)});
     TextBox Field(string text,string hint,int height=38)
     {
         var input=Add(new TextBox{Text=text,ToolTip=hint,Height=height,TextWrapping=height>40?TextWrapping.Wrap:TextWrapping.NoWrap,AcceptsReturn=height>40,VerticalScrollBarVisibility=height>40?ScrollBarVisibility.Auto:ScrollBarVisibility.Disabled,VerticalContentAlignment=height>40?VerticalAlignment.Top:VerticalAlignment.Center,Padding=new Thickness(7,5,7,4),Margin=new Thickness(2,3,2,3)});
-        System.Windows.Automation.AutomationProperties.SetName(input,hint);return input;
+        input.Tag=hint;System.Windows.Automation.AutomationProperties.SetName(input,hint);return input;
     }
     void Guard(Action run)
     {
         try { run(); }
         catch(Exception error) {Notice(error.Message);}
     }
-    Button KeyButton(string text,Action run,string tint="#F4EDE2")
+    Button KeyButton(string text,Action run,string tint="#EDF2EF")
     {
-        var item=new Button{Content=text,Margin=new Thickness(2,0,2,0),Background=Paint(tint)};
+        var item=new Button{Content=text,Margin=new Thickness(3,0,3,0),Background=Paint(tint),Padding=new Thickness(0)};
+        if(text!="")System.Windows.Automation.AutomationProperties.SetName(item,text);
+        if(tint=="#205E53")item.Foreground=Brushes.White;
         item.Click+=(_,_)=>Guard(run);return item;
     }
     void Row(params UIElement[] items)
@@ -158,14 +203,19 @@ sealed partial class Pet
     }
     Button Switch(string title,Func<bool> read,Action<bool> write)
     {
-        var button=KeyButton("",()=>{});
-        void Refresh(){bool enabled=read();button.Content=title+(enabled?"  ·  开":"  ·  关");button.Background=Paint(enabled?"#DAF2E8":"#F4EDE2");}
+        var button=KeyButton(title,()=>{},"#F1F5F2");
+        var knob=new Border{CornerRadius=new CornerRadius(8),Width=16,Height=16,Background=Brushes.White,Margin=new Thickness(3,0,3,0)};
+        var track=new Border{CornerRadius=new CornerRadius(11),Width=37,Height=22,Child=knob,HorizontalAlignment=HorizontalAlignment.Right};
+        button.HorizontalContentAlignment=HorizontalAlignment.Stretch;
+        button.Content=new Grid{Margin=new Thickness(12,0,11,0),Children={new TextBlock{Text=title,VerticalAlignment=VerticalAlignment.Center},track}};
+        void Refresh(){bool enabled=read();track.Background=Paint(enabled?"#248470":"#95A6A0");knob.HorizontalAlignment=enabled?HorizontalAlignment.Right:HorizontalAlignment.Left;System.Windows.Automation.AutomationProperties.SetItemStatus(button,enabled?"开":"关");}
         button.Click+=(_,_)=>Guard(()=>{write(!read());Save();Refresh();});Refresh();return button;
     }
     Button Tile(string icon,string label,Action run,string tint="#F4EEE6")
     {
-        var button=KeyButton("",run,tint);button.Height=73;
-        button.Content=new StackPanel{Children={new TextBlock{FontFamily=new FontFamily("Segoe MDL2 Assets"),Text=icon,FontSize=20,HorizontalAlignment=HorizontalAlignment.Center,Foreground=Paint("#365F58"),Margin=new Thickness(0,0,0,6)},new TextBlock{Text=label,HorizontalAlignment=HorizontalAlignment.Center}}};
+        var button=KeyButton(label,run,tint);button.Height=78;
+        var symbol=new System.Windows.Shapes.Path{Data=Geometry.Parse(icon),Stretch=Stretch.Uniform,Stroke=Paint("#305F55"),StrokeThickness=1.7,StrokeStartLineCap=PenLineCap.Round,StrokeEndLineCap=PenLineCap.Round,StrokeLineJoin=PenLineJoin.Round,Width=23,Height=23,HorizontalAlignment=HorizontalAlignment.Center,Margin=new Thickness(0,0,0,7)};
+        button.Content=new StackPanel{Children={symbol,new TextBlock{Text=label,HorizontalAlignment=HorizontalAlignment.Center}}};
         return button;
     }
     T Dialog<T>(Func<T> run)
@@ -179,21 +229,26 @@ sealed partial class Pet
     string? Target(string name,string filter)=>Dialog(()=>{var picker=new SaveFileDialog{FileName=name,Filter=filter,OverwritePrompt=true};return picker.ShowDialog(panel)==true ? picker.FileName : null;});
     void Settings()
     {
-        Navigate(3,"偏好设置",482);
-        Label("桌面",true);
+        Navigate(3,"偏好设置",root:true);
+        Label("桌面显示",true);
         Row(Switch("鼠标穿透",()=>baby.PassThrough,ApplyPassThrough),Switch("登录自启",IsStartup,SetStartup));
         Row(KeyButton("大小 · "+sizeNames[baby.Scale-1],()=>{ChangeSize(baby.Scale%4+1);Settings();}),Switch("自由漫游",()=>baby.Roam,value=>{baby.Roam=value;anchor=Left;if(pose==Pose.Walk)SetPose(Pose.Idle,6000);}));
-        Label("穿透后，右键托盘小熊可恢复鼠标操作。");
-        Label("陪伴",true);
-        Row(KeyButton("主动关心",Greetings,"#FFE5C7"),KeyButton("声音与音量",Audio,"#E5EDF9"));
-        Row(Switch("气泡",()=>!baby.Quiet,value=>{baby.Quiet=!value;if(!value)bubble.Visibility=Visibility.Hidden;}),KeyButton("剪贴板权限",Clips));
+        Label("陪伴与隐私",true);
+        Row(Switch("对话气泡",()=>!baby.Quiet,value=>{baby.Quiet=!value;if(!value)bubble.Visibility=Visibility.Hidden;}),Switch("剪贴板记录",()=>baby.Listen,SetListener));
+        Row(KeyButton("主动关心    ›",Greetings,"#FCEBD9"),KeyButton("声音与音量    ›",Audio,"#E7EEFA"));
+        Notice("开启穿透后，右键托盘小熊可恢复鼠标操作。");
     }
     void Utilities()
     {
-        Navigate(1,"常用工具",450);
-        Row(Tile("\uE8BD","剪贴板",Clips,"#E2F1EB"),Tile("\uE9D9","性能",Performance,"#E5EDFB"),Tile("\uE70B","工作记录",()=>Journal(DateTime.Today),"#FCEAD5"));
-        Row(Tile("\uE823","时间戳",()=>Timestamps("")),Tile("\uE8B7","暂存架",Shelf),Tile("\uE916","专注提醒",()=>SwitchPage(true)));
-        Row(KeyButton("万能拖拽助手  ·  选择文件",()=>Files(Pick("所有文件|*.*",true)),"#D7F0E7"));
-        Label("拖给宝宝或面板，可处理文件、图片、日志、链接、文本和 JSON。开启穿透时请拖到面板。");
+        Navigate(1,"常用工具",root:true);
+        Row(Tile("M7,4 H4 Q2,4 2,6 V21 H20 V6 Q20,4 18,4 H15 M7,2 H15 V6 H7 Z M7,11 H15 M7,16 H12","剪贴板",Clips,"#E2F1EB"),Tile("M3,3 H23 V18 H3 Z M13,18 V22 M8,22 H18 M6,11 H9 L11,7 14,14 16,10 H20","电脑性能",Performance,"#E5EDFB"),Tile("M3,2 H16 L21,7 V22 H3 Z M15,2 V8 H21 M7,12 H16 M7,17 H13","工作记录",()=>Journal(DateTime.Today),"#FCEAD5"));
+        Row(Tile("M2,12 A10,10 0 1 1 22,12 A10,10 0 1 1 2,12 M12,6 V12 L17,15","时间戳",()=>Timestamps(""),"#F5E9F0"),Tile("M2,4 H9 L12,7 H22 V20 H2 Z M2,11 H22","暂存架",Shelf,"#FAF0DC"),Tile("M3,14 A9,9 0 1 1 21,14 A9,9 0 1 1 3,14 M9,1 H15 M12,1 V5 M19,7 L21,5 M12,14 L16,10","专注提醒",()=>SwitchPage(true),"#EDE9F9"));
+        var drop=Add(KeyButton("选择文件",()=>Files(Pick("所有文件|*.*",true)),"#EFF8F2"));
+        drop.Height=88;drop.Margin=new Thickness(3,10,3,0);drop.HorizontalContentAlignment=HorizontalAlignment.Stretch;
+        var area=new Grid{Height=84};
+        area.Children.Add(new System.Windows.Shapes.Rectangle{RadiusX=12,RadiusY=12,Stroke=Paint("#6EAC96"),StrokeDashArray=[5,4],Margin=new Thickness(1)});
+        area.Children.Add(new System.Windows.Shapes.Path{Data=Geometry.Parse("M2,16 L2,22 26,22 26,16 M14,17 L14,1 M7,8 L14,1 21,8"),Stroke=Paint("#246E5D"),StrokeThickness=2,StrokeLineJoin=PenLineJoin.Round,HorizontalAlignment=HorizontalAlignment.Left,VerticalAlignment=VerticalAlignment.Center,Margin=new Thickness(22,0,0,0)});
+        area.Children.Add(new StackPanel{VerticalAlignment=VerticalAlignment.Center,Margin=new Thickness(67,0,0,0),Children={new TextBlock{Text="拖到这里，或点击选择文件",FontSize=14,FontWeight=FontWeights.Bold},new TextBlock{Text="图片、文件、日志、文字和链接",FontSize=12,Margin=new Thickness(0,5,0,0),Foreground=Paint("#526D62")}}});
+        drop.Content=area;
     }
 }

@@ -15,6 +15,7 @@ namespace BearBaby;
 sealed partial class Pet
 {
     bool syncing;
+    DateTime journalDay=DateTime.Today;
     string DailyFile(DateTime day,string kind="notes")=>Local($"Journal/{day:yyyy-MM-dd}.{kind}.txt");
     string ReadDay(DateTime day,string kind="notes")
     {
@@ -34,6 +35,7 @@ sealed partial class Pet
     void Journal(DateTime day)
     {
         Navigate(1,"每日工作记录",596);
+        journalDay=day;
         Row(KeyButton("前一天",()=>Journal(day.AddDays(-1))),KeyButton(day.ToString("MM 月 dd 日"),()=>Journal(DateTime.Today),"#D1F0E6"),KeyButton("后一天",()=>Journal(day.AddDays(1))));
         Label($"{day:yyyy-MM-dd}     ·     写下今天的进展，自动保存在本机");
         var notes=Field(ReadDay(day),"工作内容",120);
@@ -41,9 +43,9 @@ sealed partial class Pet
         bool dirty=false;
         void Persist(){flush.Stop();if(!dirty)return;WriteLocal(DailyFile(day),notes.Text);dirty=false;Notice("本机已保存");}
         flush.Tick+=(_,_)=>Guard(Persist);
-        notes.TextChanged+=(_,_)=>{dirty=true;flush.Stop();flush.Start();};
+        notes.TextChanged+=(_,_)=>{dirty=true;Notice("正在保存…");flush.Stop();flush.Start();};
         onLeave=()=>Guard(Persist);
-        Row(KeyButton("复制日报",()=>Copy(Report(day,notes.Text))),KeyButton("导出文本",()=>{
+        Row(KeyButton("复制日报",()=>Copy(Report(day,notes.Text)),"#205E53"),KeyButton("导出文本",()=>{
             string? target=Target($"{day:yyyyMMdd}-工作记录.txt","文本|*.txt");if(target!=null)File.WriteAllText(target,Report(day,notes.Text));
         }));
         var svn=Field(ReadDay(day,"svn"),"SVN 记录",83);svn.IsReadOnly=true;
@@ -54,6 +56,7 @@ sealed partial class Pet
     void Projects()
     {
         Navigate(1,"SVN 项目",523);
+        backTo=()=>Journal(journalDay);
         Label("作者筛选，留空包含所有作者。仅查询已选工作副本在仓库中的提交。");
         var author=Field(baby.Author,"SVN 作者");
         author.TextChanged+=(_,_)=>{baby.Author=author.Text.Trim();};onLeave=Save;
@@ -63,7 +66,7 @@ sealed partial class Pet
         {
             Label(path);Row(KeyButton("移出列表",()=>{baby.Projects.Remove(path);Save();Projects();}));
         }
-        Row(KeyButton("返回今日记录",()=>Journal(DateTime.Today)));
+        Row(KeyButton("返回工作记录",()=>Journal(journalDay)));
     }
     static IEnumerable<string> Entries(string xml,DateTime day,string author,string project)
     {

@@ -185,15 +185,17 @@ sealed partial class Pet : Window
     {
         panel.Portrait.Source=frames[0,0];
         panel.Dismiss.Click+=(_,_)=>panel.Hide();
-        panel.Deactivated+=(_,_)=>{if (proofFolder==null && !exiting && !dialogOpen && !panel.Page.IsVisible) panel.Hide();};
-        panel.IsVisibleChanged+=(_,_)=>{if (!panel.IsVisible) LeavePage();};
-        panel.PreviewKeyDown+=(_,args)=>{if (args.Key==Key.Escape) panel.Hide();};
+        panel.Deactivated+=(_,_)=>{if (proofFolder==null && !exiting && !dialogOpen && !pinned && backTo==null && tab==0) panel.Hide();};
+        panel.IsVisibleChanged+=(_,_)=>{if (!panel.IsVisible){LeavePage();positioned=false;}};
         panel.Closing+=(_,args)=>{if (!exiting) {args.Cancel=true;panel.Hide();}};
         panel.Feed.Click+=(_,_)=>Act(Pose.Eat);
         panel.Play.Click+=(_,_)=>Act(Pose.Play);
         panel.Work.Click+=(_,_)=>Act(Pose.Work);
         panel.Nap.Click+=(_,_)=>Act(manualSleep || pose==Pose.Sleep ? Pose.Love : Pose.Sleep);
-        panel.Quit.Click+=(_,_)=>Close();
+        panel.Quit.Click+=(_,_)=>{
+            if(confirmExit && Now<confirmUntil){Close();return;}
+            confirmExit=true;confirmUntil=Now+4000;panel.Quit.Content="确认退出？";panel.Quit.Background=Paint("#FFE5DF");
+        };
         panel.HidePet.Click+=(_,_)=>HideBaby();
         panel.Quiet.Click+=(_,_)=>{
             baby.Quiet=!baby.Quiet;
@@ -240,10 +242,13 @@ sealed partial class Pet : Window
     void PositionPanel()
     {
         var area=Area();
-        panel.Left=Math.Clamp(Left+(Width-panel.Width)/2,area.Left,Math.Max(area.Left,area.Right-panel.Width));
+        double preferredLeft=movedPanel?.X??(positioned?panel.Left:Left+(Width-panel.Width)/2);
+        panel.Left=Math.Clamp(preferredLeft,area.Left,Math.Max(area.Left,area.Right-panel.Width));
         double above=Top+35-panel.Height;
         double below=Top+Height-5;
-        panel.Top=Math.Clamp(above>=area.Top ? above : below,area.Top,Math.Max(area.Top,area.Bottom-panel.Height));
+        double preferredTop=movedPanel?.Y??(positioned?panel.Top:above>=area.Top?above:below);
+        panel.Top=Math.Clamp(preferredTop,area.Top,Math.Max(area.Top,area.Bottom-panel.Height));
+        positioned=true;
     }
 
     void UpdatePanel()

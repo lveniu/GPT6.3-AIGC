@@ -24,7 +24,7 @@ sealed partial class Pet
             File.AppendAllText(log,"PASS "+label+Environment.NewLine);
         }
         void Click(Button button) => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
-        Button Control(string title)=>panel.Page.Children.OfType<UniformGrid>().SelectMany(row=>row.Children.OfType<Button>()).First(button=>button.Content is string name && name.StartsWith(title));
+        Button Control(string title)=>panel.Page.Children.OfType<UniformGrid>().SelectMany(row=>row.Children.OfType<Button>()).First(button=>System.Windows.Automation.AutomationProperties.GetName(button).StartsWith(title));
         void PageShot(string name)
         {
             Capture(panel,name);
@@ -47,6 +47,7 @@ sealed partial class Pet
             Check(baby.Choose(1,13,17)==Pose.Work,"active computer companion");
             Capture(this,"pet");ShowPanel();Capture(panel,"panel");
             Check(panel.IsVisible && panel.Quit.ActualHeight>=40,"care panel layout");
+            Check(panel.Viewport.ScrollableHeight==0,"home fits");
             double food=baby.Food;
             Click(panel.Feed);Check(pose==Pose.Eat && baby.Food>food && !panel.IsVisible,"feed");
             ShowPanel();Click(panel.Play);Check(pose==Pose.Play && baby.Joy>90,"baby rattle");
@@ -108,8 +109,17 @@ sealed partial class Pet
             Left=-50000; Top=-50000; ClampLocation();Check(Area().Contains(new Point(Left,Top)),"off-screen recovery");
             timer.Stop();reminderTimer.Stop();baby.Quiet=false;SetPose(Pose.Idle,7000);ShowPanel();
             Check(panel.Tabs.Children.Count==4,"four navigation tabs");
+            double rootTop=panel.Top,rootHeight=panel.Height;
+            Click(panel.Quit);Check(confirmExit && IsVisible,"exit needs second click");GoBack();Check(!confirmExit && panel.IsVisible,"escape cancels exit");
+            Click(panel.Pin);Check(pinned && panel.Topmost,"pin panel");Click(panel.Pin);Check(!pinned && !panel.Topmost,"unpin panel");
+            Click(panel.Avatar);Click(panel.Back);Check(panel.HomeView.IsVisible,"avatar opens wardrobe with return");
             Click((Button)panel.Tabs.Children[1]);PageShot("utilities");
+            Check(panel.Top==rootTop && panel.Height==rootHeight,"stable tools tab");
+            Check(panel.Viewport.ScrollableHeight==0,"tools fit");
+            Click(Control("专注提醒"));Click(panel.Back);Check(panel.NavBar.IsVisible && tab==1,"focus returns to tools");
             Click((Button)panel.Tabs.Children[3]);PageShot("settings");
+            Check(panel.Top==rootTop && panel.Height==rootHeight,"stable settings tab");
+            Check(panel.Viewport.ScrollableHeight==0,"settings fit");
             Click(Control("鼠标穿透"));Check(passItem.Checked && !AllowDrop && (WindowStyleBits(Handle,-20)&32)!=0,"click-through enabled");
             ApplyPassThrough(false);Check(AllowDrop && !passItem.Checked && (WindowStyleBits(Handle,-20)&32)==0,"click-through restored");
             Greetings();PageShot("greetings");Audio();PageShot("audio");Sound(0,true);Check(panel.Hint.Text.Contains("先选择"),"missing audio handled");
@@ -124,6 +134,14 @@ sealed partial class Pet
             Check(message.Text=="","quiet suppresses greetings");
             HideBaby();CareTick(day.AddDays(1).AddHours(9));Check(message.Text=="","hidden suppresses greetings");
             Restore();timer.Stop();ShowPanel();Click((Button)panel.Tabs.Children[2]);PageShot("growth");
+            Check(panel.NavBar.IsVisible && panel.Height==rootHeight,"stable growth tab");
+            Check(panel.Viewport.ScrollableHeight==0,"growth fits");
+            Click(Control("设置宝宝生日"));PageShot("birthday");var birthBox=panel.Page.Children.OfType<TextBox>().Single();birthBox.Text="2999-12-31";Click(Control("保存生日"));Check(baby.Birthday==null,"future birthday rejected");
+            var calendar=panel.Page.Children.OfType<Calendar>().Single();calendar.SelectedDate=birth;Check(birthBox.Text=="2024-01-31","calendar populates date");
+            Check(calendar.BlackoutDates.Contains(DateTime.Today.AddDays(1)) && panel.Viewport.ScrollableHeight==0,"calendar fits and future dates disabled");
+            birthBox.Text="2024-02-01";Check(calendar.SelectedDate==birth.AddDays(1),"typed date updates calendar");birthBox.Text="2024-01-31";
+            Click(Control("保存生日"));Check(baby.Birthday==birth && panel.NavBar.IsVisible,"birthday saved");PageShot("milestones");
+            Click(Control("录音"));GoBack();Check(tab==2 && panel.NavBar.IsVisible,"audio returns to growth");
             Wardrobe();PageShot("wardrobe");
             for(int index=0;index<8;index++)
             {
@@ -144,11 +162,13 @@ sealed partial class Pet
             Check(history.Count==0 && favorites.Count==0 && list.Items.Count==0,"clipboard switched off and cleared");
             Check(ParseStamp("0")==ParseStamp("1970-01-01 08:00") && ParseStamp("1700000000")==ParseStamp("1700000000000") && ParseStamp("1970-01-01 08:00:00.123").ToUnixTimeMilliseconds()==123,"timestamps Beijing seconds and milliseconds");
             OpenDrop(new DataObject(DataFormats.UnicodeText,"1700000000000"));PageShot("timestamp");Check(panel.Heading.Text.Contains("时间戳"),"dropped timestamp routing");
+            var stampInput=panel.Page.Children.OfType<TextBox>().Single();stampInput.Text="0";Check(!Control("复制全部").IsEnabled,"stale timestamp actions disabled");Click(Control("自动转换"));Check(Control("复制全部").IsEnabled,"converted time actions enabled");
             Performance();await Task.Delay(400);live!();PageShot("performance");
             var stats=string.Join(" ",panel.Page.Children.OfType<TextBlock>().Select(item=>item.Text));
             Check(stats.Contains("CPU") && stats.Contains("内存") && stats.Contains("KB/s") && stats.Contains("可用"),"cpu ram network disk sampled");
             Journal(day);panel.Page.Children.OfType<TextBox>().First().Text="完成桌宠验收";Journal(day.AddDays(-1));
             Check(ReadDay(day)=="完成桌宠验收" && ReadDay(day.AddDays(-1))=="","daily autosave and day isolation");Projects();PageShot("projects");
+            GoBack();Check(journalDay==day.AddDays(-1) && panel.Heading.Text=="每日工作记录","project settings preserve journal day");
             if(Environment.GetEnvironmentVariable("PET_VERIFY_LOCAL_WC") is string repo)
             {
                 baby.Projects.Add(repo);baby.Author="petcheck";await SyncDay(day,true);await SyncDay(day,true);
@@ -177,6 +197,7 @@ sealed partial class Pet
             WriteImage(ReadPhoto(photos[0],120),Local("resized.jpg"),true);
             Check(ReadPhoto(Local("resized.jpg"),0).PixelWidth==120 && ReadPhoto(photos[0],0).PixelWidth==320,"JPEG resize preserves original");
             ProcessText("{\"宝宝\":1}");Click(Control("整理 JSON"));PageShot("text");Click(Control("压缩 JSON"));
+            Click(Control("提取异常"));Click(Control("转换时间"));GoBack();Check(panel.Heading.Text=="文本助手","text draft returns from conversion");
             Check(panel.Page.Children.OfType<TextBox>().Single().Text=="{\"宝宝\":1}" && LogLines(["ok","异常","Error"])=="异常"+Environment.NewLine+"Error","JSON and log processing");
             panel.Hide();
         }

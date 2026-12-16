@@ -16,13 +16,19 @@ namespace BearBaby;
 
 sealed partial class Pet
 {
-    static void DragPreview(object sender,DragEventArgs args)
+    void DragPreview(object sender,DragEventArgs args)
     {
         args.Effects=args.Data.GetDataPresent(DataFormats.FileDrop) || args.Data.GetDataPresent(DataFormats.UnicodeText) ? DragDropEffects.Copy : DragDropEffects.None;
+        if(sender==panel)
+        {
+            panel.DropTitle.Text=args.Data.GetDataPresent(DataFormats.FileDrop)?"松开，选择文件操作":"松开，处理这段文字";
+            panel.DropCue.Visibility=args.Effects==DragDropEffects.Copy?Visibility.Visible:Visibility.Collapsed;
+        }
         args.Handled=true;
     }
     void ReceiveDrop(object sender,DragEventArgs args)
     {
+        panel.DropCue.Visibility=Visibility.Collapsed;
         args.Handled=true;args.Effects=DragDropEffects.Copy;
         Guard(()=>OpenDrop(args.Data));
     }
@@ -47,7 +53,7 @@ sealed partial class Pet
             Label(path);
             Row(KeyButton("复制",()=>Copy(path)),KeyButton(folder?"打开目录":file?"处理文件":"查看",()=>{
                 if(folder)Process.Start(new ProcessStartInfo("explorer.exe"){UseShellExecute=false,ArgumentList={path}});
-                else if(file)Files([path]);else ProcessText(path);
+                else {if(file)Files([path]);else ProcessText(path);backTo=Shelf;}
             }),KeyButton("移出",()=>{baby.Shelf.Remove(path);Save();Shelf();}));
         }
     }
@@ -69,7 +75,7 @@ sealed partial class Pet
             if(!Uri.TryCreate(input.Text,UriKind.Absolute,out var uri) || uri.Scheme is not ("http" or "https")) {Notice("请输入完整的网页链接");return;}
             Store([input.Text]);
         }));
-        Row(KeyButton("转换时间",()=>Timestamps(input.Text)),KeyButton("提取异常",()=>input.Text=LogLines(input.Text.Split('\n'))));
+        Row(KeyButton("转换时间",()=>{var draft=input.Text;var parent=backTo;Timestamps(draft);backTo=()=>{ProcessText(draft);backTo=parent;};}),KeyButton("提取异常",()=>{var lines=LogLines(input.Text.Split('\n'));if(lines==""){Notice("没有匹配的异常行，已保留原文");return;}input.Text=lines;}));
     }
     static string LogLines(IEnumerable<string> lines)
     {

@@ -6,6 +6,7 @@ using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Globalization;
+using Calendar=System.Windows.Controls.Calendar;
 using System.Collections.Generic;
 
 namespace BearBaby;
@@ -72,7 +73,11 @@ sealed partial class Pet
     }
     void Wardrobe()
     {
-        Navigate(2,"换装",478);
+        var origin=panel.Heading.Text=="宝宝衣橱"?backTo:null;
+        int parent=tab;
+        Navigate(2,"宝宝衣橱",478);
+        backTo=origin??(()=>OpenTab(parent));
+        Label("正在穿  ·  "+outfits[baby.Suit],true);
         var face=FaceFor(1);
         for(int pair=0;pair<2;pair++)
         {
@@ -80,14 +85,15 @@ sealed partial class Pet
             for(int slot=0;slot<4;slot++)
             {
                 int selected=pair*4+slot;
-                var button=KeyButton("",()=>{baby.Suit=selected;LoadOutfit();Save();Wardrobe();},selected==baby.Suit?"#CEEFDF":"#F4EFE6");
+                var button=KeyButton(outfits[selected],()=>{if(selected==baby.Suit)return;baby.Suit=selected;LoadOutfit();Save();Wardrobe();},selected==baby.Suit?"#DBF2E7":"#F6F2EB");
+                if(selected==baby.Suit)button.BorderBrush=Paint("#26806A");
                 button.Height=106;
                 button.Content=new StackPanel{Children={new Image{Width=69,Height=69,Source=Compose(Art($"suit{selected}"),face,0,0)},new TextBlock{Text=outfits[selected],HorizontalAlignment=HorizontalAlignment.Center}}};
                 buttons.Add(button);
             }
             Row(buttons.ToArray());
         }
-        Label("点选即换装，全部保留宝宝的日常动作。");
+        Label("点选造型立即换装，自动记住你的选择。");
     }
     void Sound(int index,bool preview=false)
     {
@@ -98,7 +104,10 @@ sealed partial class Pet
     }
     void Audio()
     {
+        var origin=panel.Heading.Text=="声音与音量"?backTo:null;
+        int parent=tab;
         Navigate(3,"声音与音量",558);
+        backTo=origin??(()=>OpenTab(parent));
         Row(Switch("声音",()=>baby.Voice,value=>{baby.Voice=value;if(!value)player.Stop();}),KeyButton("停止播放",player.Stop));
         var value=Label($"音量    {baby.Volume}%");
         var volume=Add(new Slider{Minimum=0,Maximum=100,Value=baby.Volume,Margin=new Thickness(6)});
@@ -119,22 +128,28 @@ sealed partial class Pet
     void Greetings()
     {
         Navigate(3,"主动关心",582);
-        Row(Switch("日常关心",()=>baby.Caring,value=>baby.Caring=value),KeyButton("试一句",()=>{panel.Hide();Say(baby.Messages[0],5000);}));
-        Label("按本机时间每天一次，取消勾选可单独关闭。");
         var toggle=new CheckBox[5];var times=new TextBox[5];var notes=new TextBox[5];
+        int active=0;
+        Row(Switch("日常关心",()=>baby.Caring,value=>baby.Caring=value),KeyButton("预览话语",()=>Notice(notes[active].Text)));
+        Label("每天按本机时间提醒。选中一句话再点预览。");
         string[] labels=["早安","午饭","下午","下班","晚安"];
         for(int index=0;index<5;index++)
         {
             var row=Add(new DockPanel{Margin=new Thickness(1,4,1,4)});
-            toggle[index]=new CheckBox{Content=labels[index],IsChecked=baby.Enabled[index],Width=61,VerticalAlignment=VerticalAlignment.Center};
+            int slot=index;
+            toggle[index]=new CheckBox{Content=labels[index],IsChecked=baby.Enabled[index],Width=61,Height=40,VerticalContentAlignment=VerticalAlignment.Center};
             times[index]=new TextBox{Text=baby.Times[index],MaxLength=5,Width=61,Margin=new Thickness(0,0,5,0)};
             notes[index]=new TextBox{Text=baby.Messages[index],MaxLength=42,ToolTip=baby.Messages[index]};
+            notes[index].GotKeyboardFocus+=(_,_)=>active=slot;
+            notes[index].TextChanged+=(_,_)=>{notes[slot].ToolTip=notes[slot].Text;Notice("有改动，记得保存");};
+            times[index].TextChanged+=(_,_)=>Notice("有改动，记得保存");
+            toggle[index].Click+=(_,_)=>Notice("有改动，记得保存");
             row.Children.Add(toggle[index]);row.Children.Add(times[index]);row.Children.Add(notes[index]);
         }
         Row(KeyButton("保存时间和话语",()=>{
             if(times.Any(box=>!TimeOnly.TryParseExact(box.Text,"HH:mm",CultureInfo.InvariantCulture,DateTimeStyles.None,out _)) || notes.Any(box=>string.IsNullOrWhiteSpace(box.Text))) {Notice("请填写 24 小时时间和每句关心话语");return;}
             baby.Times=times.Select(box=>box.Text).ToArray();baby.Messages=notes.Select(box=>box.Text).ToArray();baby.Enabled=toggle.Select(box=>box.IsChecked==true).ToArray();Save();Notice("已保存，关闭气泡时保持安静");
-        },"#CDEDE4"));
+        },"#205E53"));
     }
     static int Months(DateTime birth,DateTime today)
     {
@@ -168,7 +183,7 @@ sealed partial class Pet
     }
     void Growth()
     {
-        Navigate(2,"成长时光",520);
+        Navigate(2,"成长时光",root:true);
         var date=DateTime.Today;
         if(baby.Birthday is DateTime born)
         {
@@ -177,12 +192,31 @@ sealed partial class Pet
             var events=new[]{("满月",born.AddMonths(1)),("百天",born.AddDays(99)),("周岁",born.AddYears(1)),($"满 {months+1} 个月",born.AddMonths(months+1))};
             Label(string.Join("   ",events.Where(item=>item.Item2>=date).DistinctBy(item=>item.Item2).Select(item=>$"{item.Item1} {(item.Item2-date).Days} 天后")));
         }
-        else Label("填写生日（年-月-日），查看月龄、满月、百天和周岁倒计时。 ");
-        var birthday=Field(baby.Birthday?.ToString("yyyy-MM-dd")??"","出生日期 yyyy-MM-dd");
-        Row(KeyButton("保存生日",()=>{if(!ParseDay(birthday.Text,out var value)){Notice("请按 2026-01-31 格式输入已到的日期");return;}baby.Birthday=value;Save();Growth();},"#FCE6C7"),KeyButton("清空生日",()=>{baby.Birthday=null;Save();Growth();}));
-        Row(Tile("\uE91B","衣橱",Wardrobe,"#E7F3E8"),Tile("\uEB9F",$"相册 · {baby.Album.Count}",Album,"#FCE8D9"),Tile("\uE767","录音",Audio,"#E8E8FA"));
-        Row(KeyButton("导入照片",()=>ImportPhotos(Pick(Images,true))),KeyButton("去年今天",()=>Browse(baby.Album.Where(item=>item.Day==date.AddYears(-1)).ToList(),0,"去年今天")));
-        Label("生日按出生当日为第 1 天计算。照片可在相册里改日期或设为表情。 ");
+        else {Label("宝宝的成长日历",true);Label("设置出生日期，看看还有几天满月、百天或过生日。");}
+        Row(KeyButton(baby.Birthday is DateTime saved?$"出生于  {saved:yyyy-MM-dd}     ·     修改生日    ›":"设置宝宝生日    ›",BirthdayPage,"#DEEFE6"));
+        Label("我的珍藏",true);
+        Row(Tile("M2,6 L9,2 Q12,8 15,2 L22,6 19,11 17,10 V22 H7 V10 L5,11 Z","衣橱",Wardrobe,"#E7F3E8"),Tile("M2,3 H22 V21 H2 Z M2,17 L8,11 12,15 16,10 22,16 M10,7 A2,2 0 1 1 6,7 A2,2 0 1 1 10,7",$"相册 · {baby.Album.Count}",Album,"#FCE8D9"),Tile("M8,6 A4,4 0 0 1 16,6 V11 A4,4 0 0 1 8,11 Z M4,10 A8,8 0 0 0 20,10 M12,18 V22 M8,22 H16","录音",Audio,"#E8E8FA"));
+        Row(KeyButton("导入照片",()=>ImportPhotos(Pick(Images,true)),"#205E53"),KeyButton("去年今天",()=>{Browse(baby.Album.Where(item=>item.Day==date.AddYears(-1)).ToList(),0,"去年今天");backTo=Growth;}));
+    }
+    void BirthdayPage()
+    {
+        Navigate(2,"宝宝生日",550);
+        Label("出生日期",true);
+        var birthday=Field(baby.Birthday?.ToString("yyyy-MM-dd")??"","年-月-日，例如 2026-01-31");
+        var calendar=Add(new Calendar{DisplayDateEnd=DateTime.Today.AddMonths(1).AddDays(-DateTime.Today.Day),SelectedDate=baby.Birthday,DisplayDate=baby.Birthday??DateTime.Today,BorderThickness=new Thickness(0),Background=Brushes.Transparent,Margin=new Thickness(0,4,0,0)});
+        calendar.BlackoutDates.Add(new CalendarDateRange(DateTime.Today.AddDays(1),DateTime.MaxValue));
+        calendar.SelectedDatesChanged+=(_,_)=>{
+            if(calendar.SelectedDate is DateTime selected)birthday.Text=selected.ToString("yyyy-MM-dd");
+        };
+        birthday.TextChanged+=(_,_)=>{
+            if(ParseDay(birthday.Text.Trim(),out var selected) && calendar.SelectedDate!=selected){calendar.SelectedDate=selected;calendar.DisplayDate=selected;}
+        };
+        Label("出生当天算第 1 天，生日仅保存在这台电脑上。");
+        void SaveBirthday(){if(!ParseDay(birthday.Text.Trim(),out var value)){Notice("请按 2026-01-31 格式填写，不晚于今天");birthday.Focus();return;}baby.Birthday=value;Save();Growth();}
+        birthday.KeyDown+=(_,args)=>{if(args.Key==System.Windows.Input.Key.Enter){args.Handled=true;SaveBirthday();}};
+        var save=KeyButton("保存生日",SaveBirthday,"#205E53");
+        if(baby.Birthday!=null)Row(save,KeyButton("清空生日",()=>{baby.Birthday=null;Save();Growth();}));else Row(save);
+        birthday.Focus();birthday.SelectAll();
     }
     static bool ParseDay(string text,out DateTime day)=>DateTime.TryParseExact(text,"yyyy-MM-dd",CultureInfo.InvariantCulture,DateTimeStyles.None,out day) && day<=DateTime.Today;
     static DateTime PhotoDate(string path)
@@ -223,6 +257,7 @@ sealed partial class Pet
     void Browse(List<Snapshot> items,int current,string title,bool play=false)
     {
         Navigate(2,title,615);
+        backTo=Album;
         if(items.Count==0){Label("这一天还没有照片。先把照片加入成长相册吧。");Row(KeyButton("回相册",Album));return;}
         var entry=items[current];
         var photo=Add(new Image{Height=184,Stretch=Stretch.Uniform});

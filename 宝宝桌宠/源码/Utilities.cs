@@ -100,7 +100,13 @@ sealed partial class Pet
         onLeave=()=>updateClips=null;
         search.TextChanged+=(_,_)=>updateClips?.Invoke();
         list.MouseDoubleClick+=(_,_)=>Guard(()=>Copy(Selection()??""));
-        Row(KeyButton("复制",()=>Copy(Selection()??"")),KeyButton("收藏 / 取消",()=>{if(Selection() is string item){if(!favorites.Remove(item))favorites.Add(item);updateClips?.Invoke();}}),KeyButton("处理",()=>{if(Selection() is string text)ProcessText(text);}));
+        var copy=KeyButton("复制",()=>Copy(Selection()??""),"#205E53");
+        var star=KeyButton("收藏",()=>{if(Selection() is string item){if(!favorites.Remove(item))favorites.Add(item);updateClips?.Invoke();}});
+        var process=KeyButton("处理",()=>{if(Selection() is string text){ProcessText(text);backTo=Clips;}});
+        void SelectionState(){copy.IsEnabled=star.IsEnabled=process.IsEnabled=Selection()!=null;star.Content=Selection() is string value && favorites.Contains(value)?"取消收藏":"收藏";}
+        list.SelectionChanged+=(_,_)=>SelectionState();
+        list.KeyDown+=(_,args)=>{if(args.Key==System.Windows.Input.Key.Enter && Selection() is string value){args.Handled=true;Guard(()=>Copy(value));}};
+        Row(copy,star,process);SelectionState();
         updateClips();
     }
     static DateTimeOffset ParseStamp(string raw,string unit="自动")
@@ -112,19 +118,37 @@ sealed partial class Pet
     }
     void Timestamps(string initial)
     {
-        Navigate(1,"时间戳转换",515);
-        Label("输入时间戳或北京时间，支持毫秒精度。 ");
+        Navigate(1,"时间戳转换",557);
+        Label("输入时间戳或北京时间，回车转换。");
         var input=Field(initial==""?DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString():initial,"时间或时间戳");
-        var result=Field("","转换结果",136);result.IsReadOnly=true;
+        string[] captions=["北京","UTC","秒","毫秒"];
+        var results=new List<TextBlock>();
+        var actions=new List<Button>();
+        var all=KeyButton("复制全部",()=>Copy(string.Join(Environment.NewLine,results.Select((item,index)=>captions[index]+"  "+item.Text))));
+        Row(KeyButton("自动转换",()=>ConvertValue("自动"),"#205E53"),KeyButton("按秒",()=>ConvertValue("秒")),KeyButton("按毫秒",()=>ConvertValue("毫秒")));
+        foreach(string caption in captions)
+        {
+            var row=Add(new DockPanel{Margin=new Thickness(4,3,3,2)});
+            var result=new TextBlock{FontFamily=new System.Windows.Media.FontFamily("Consolas"),FontSize=14,VerticalAlignment=VerticalAlignment.Center};
+            var copy=KeyButton("复制",()=>Copy(result.Text));copy.Width=57;copy.ToolTip="复制"+caption;
+            DockPanel.SetDock(copy,Dock.Right);row.Children.Add(copy);
+            row.Children.Add(new TextBlock{Text=caption,Width=49,Foreground=Paint("#47695D"),VerticalAlignment=VerticalAlignment.Center});
+            row.Children.Add(result);results.Add(result);actions.Add(copy);
+        }
+        Row(KeyButton("当前时间",()=>{input.Text=DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();ConvertValue("自动");}),all);
+        void ClearResult(){foreach(var item in results)item.Text="";foreach(var action in actions)action.IsEnabled=false;all.IsEnabled=false;}
         void ConvertValue(string mode)
         {
-            result.Clear();var stamp=ParseStamp(input.Text,mode);
-            result.Text=$"北京  {stamp.ToOffset(TimeSpan.FromHours(8)):yyyy-MM-dd HH:mm:ss.fff}\r\nUTC   {stamp.UtcDateTime:yyyy-MM-dd HH:mm:ss.fff}\r\n秒      {stamp.ToUnixTimeSeconds()}\r\n毫秒  {stamp.ToUnixTimeMilliseconds()}";
-            Notice("支持 yyyy-MM-dd HH:mm:ss，可选择结果复制");
+            ClearResult();var stamp=ParseStamp(input.Text,mode);
+            results[0].Text=stamp.ToOffset(TimeSpan.FromHours(8)).ToString("yyyy-MM-dd HH:mm:ss.fff");
+            results[1].Text=stamp.UtcDateTime.ToString("yyyy-MM-dd HH:mm:ss.fff");
+            results[2].Text=stamp.ToUnixTimeSeconds().ToString();results[3].Text=stamp.ToUnixTimeMilliseconds().ToString();
+            foreach(var action in actions)action.IsEnabled=true;all.IsEnabled=true;
+            Notice("日期示例  2026-12-15 09:00:00");
         }
-        Row(KeyButton("自动转换",()=>ConvertValue("自动"),"#D3EFE3"),KeyButton("按秒",()=>ConvertValue("秒")),KeyButton("按毫秒",()=>ConvertValue("毫秒")));
-        Row(KeyButton("当前时间",()=>{input.Text=DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();ConvertValue("自动");}),KeyButton("复制结果",()=>Copy(result.Text)));
-        input.TextChanged+=(_,_)=>result.Clear();Guard(()=>ConvertValue("自动"));
+        input.TextChanged+=(_,_)=>{ClearResult();Notice("回车自动转换，或指定单位");};
+        input.KeyDown+=(_,args)=>{if(args.Key==System.Windows.Input.Key.Enter){args.Handled=true;Guard(()=>ConvertValue("自动"));}};
+        Guard(()=>ConvertValue("自动"));input.Focus();input.SelectAll();
     }
     [DllImport("kernel32.dll")]static extern bool GetSystemTimes(out long idle,out long kernel,out long user);
     [StructLayout(LayoutKind.Sequential)] struct Memory {public uint Length,Load;public ulong Total,Free,Page,FreePage,Virtual,FreeVirtual,Extra;}
