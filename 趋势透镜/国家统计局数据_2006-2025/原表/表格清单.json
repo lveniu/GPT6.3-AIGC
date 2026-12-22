@@ -1,0 +1,194 @@
+[
+  {
+    "表": "provincePopulation",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年度七指标",
+    "原表格数": 620,
+    "有效数": 620,
+    "空白数": 0
+  },
+  {
+    "表": "provinceRates",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年度七指标",
+    "原表格数": 620,
+    "有效数": 620,
+    "空白数": 0
+  },
+  {
+    "表": "provinceDeaths",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年度七指标",
+    "原表格数": 620,
+    "有效数": 620,
+    "空白数": 0
+  },
+  {
+    "表": "provinceGrowth",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年度七指标",
+    "原表格数": 620,
+    "有效数": 620,
+    "空白数": 0
+  },
+  {
+    "表": "provinceUrban",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年度七指标",
+    "原表格数": 620,
+    "有效数": 620,
+    "空白数": 0
+  },
+  {
+    "表": "provinceRural",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年度七指标",
+    "原表格数": 620,
+    "有效数": 620,
+    "空白数": 0
+  },
+  {
+    "表": "provinceRetail",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年度七指标",
+    "原表格数": 620,
+    "有效数": 620,
+    "空白数": 0
+  },
+  {
+    "表": "nationalPopulation",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "口径": "全国年度人口与社零",
+    "原表格数": 100,
+    "有效数": 100,
+    "空白数": 0
+  },
+  {
+    "表": "nationalAge",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "口径": "全国年度人口与社零",
+    "原表格数": 140,
+    "有效数": 140,
+    "空白数": 0
+  },
+  {
+    "表": "nationalRates",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "口径": "全国年度人口与社零",
+    "原表格数": 60,
+    "有效数": 60,
+    "空白数": 0
+  },
+  {
+    "表": "nationalRetail",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "口径": "全国年度人口与社零",
+    "原表格数": 20,
+    "有效数": 20,
+    "空白数": 0
+  },
+  {
+    "表": "sampleTotal",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年龄与抚养比抽样",
+    "原表格数": 620,
+    "有效数": 558,
+    "空白数": 62
+  },
+  {
+    "表": "sampleChildren",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年龄与抚养比抽样",
+    "原表格数": 620,
+    "有效数": 558,
+    "空白数": 62
+  },
+  {
+    "表": "sampleAdults",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年龄与抚养比抽样",
+    "原表格数": 620,
+    "有效数": 558,
+    "空白数": 62
+  },
+  {
+    "表": "sampleSeniors",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年龄与抚养比抽样",
+    "原表格数": 620,
+    "有效数": 558,
+    "空白数": 62
+  },
+  {
+    "表": "sampleDependency",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年龄与抚养比抽样",
+    "原表格数": 620,
+    "有效数": 558,
+    "空白数": 62
+  },
+  {
+    "表": "sampleChildDep",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年龄与抚养比抽样",
+    "原表格数": 620,
+    "有效数": 558,
+    "空白数": 62
+  },
+  {
+    "表": "sampleOldDep",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData",
+    "口径": "31省年龄与抚养比抽样",
+    "原表格数": 620,
+    "有效数": 558,
+    "空白数": 62
+  },
+  {
+    "表": "monthlyRetail",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+    "口径": "全国社零月报",
+    "原表格数": 1920,
+    "有效数": 1510,
+    "空白数": 410
+  },
+  {
+    "表": "monthlyPlace",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+    "口径": "全国社零月报",
+    "原表格数": 1920,
+    "有效数": 1368,
+    "空白数": 552
+  },
+  {
+    "表": "monthlyType",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+    "口径": "全国社零月报",
+    "原表格数": 3840,
+    "有效数": 2686,
+    "空白数": 1154
+  },
+  {
+    "表": "monthlyRetail2026",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+    "口径": "2026年全国社零月报补充",
+    "原表格数": 88,
+    "有效数": 76,
+    "空白数": 12
+  },
+  {
+    "表": "monthlyPlace2026",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+    "口径": "2026年全国社零月报补充",
+    "原表格数": 88,
+    "有效数": 76,
+    "空白数": 12
+  },
+  {
+    "表": "monthlyType2026",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData",
+    "口径": "2026年全国社零月报补充",
+    "原表格数": 176,
+    "有效数": 152,
+    "空白数": 24
+  }
+]

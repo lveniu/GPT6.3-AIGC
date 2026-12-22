@@ -1,0 +1,3002 @@
+[
+  {
+    "时间": "2006",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 131448,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 132129,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 132802,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 133450,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 134091,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 134916,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 135922,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 136726,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 137646,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 138326,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 139232,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 140011,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 140541,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 141008,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 141212,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 141260,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 141175,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 140967,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 140828,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "全国",
+    "指标": "年末总人口",
+    "数值": 140489,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "年末总人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 67728,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 68048,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 68357,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 68647,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 68748,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 69161,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 69660,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 70063,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 70522,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 70857,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 71307,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 71650,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 71864,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 72039,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 72357,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 72311,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 72206,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 72032,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 71909,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "全国",
+    "指标": "男性人口",
+    "数值": 71685,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "男性人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 63720,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 64081,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 64445,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 64803,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 65343,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 65755,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 66262,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 66663,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 67124,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 67469,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 67925,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68361,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68677,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68969,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68855,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68949,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68969,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68935,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68919,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "全国",
+    "指标": "女性人口",
+    "数值": 68804,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "女性人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 58288,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 60633,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 62403,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 64512,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 66978,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 69927,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 72175,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 74502,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 76738,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 79302,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 81924,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 84343,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 86433,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 88426,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 90220,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 91425,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 92071,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 93267,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 94350,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "全国",
+    "指标": "城镇人口",
+    "数值": 95380,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "城镇人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 73160,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 71496,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 70399,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 68938,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 67113,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 64989,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 63747,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 62224,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 60908,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 59024,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 57308,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 55668,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 54108,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 52582,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 50992,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 49835,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 49104,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 47700,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 46478,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "全国",
+    "指标": "乡村人口",
+    "数值": 45109,
+    "单位": "万人",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "乡村人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 25961,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 25660,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 25166,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 24659,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 22259,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 22261,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 22427,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 22423,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 22712,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 22824,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 23252,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 23522,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 23751,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 23689,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 25277,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 24678,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 23908,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 23063,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 22240,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "0-14岁人口",
+    "指标": "分年龄人口",
+    "数值": 21276,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "0-14岁人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 95068,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 95833,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 96680,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 97484,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 99938,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 100378,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 100718,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 101041,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 101032,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 100978,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 100943,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 100528,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 100065,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 99552,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 96871,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 96526,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 96289,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 96228,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 96565,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "15-64岁人口",
+    "指标": "分年龄人口",
+    "数值": 96848,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "15-64岁人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 10419,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2007",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 10636,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2008",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 10956,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2009",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 11307,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2010",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 11894,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2011",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 12277,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2012",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 12777,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2013",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 13262,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2014",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 13902,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2015",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 14524,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2016",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 15037,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2017",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 15961,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2018",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 16724,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2019",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 17767,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2020",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 19064,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2021",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 20056,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2022",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 20978,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2023",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 21676,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2024",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 22023,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2025",
+    "对象": "65岁及以上人口",
+    "指标": "分年龄人口",
+    "数值": 22365,
+    "单位": "万人",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "65岁及以上人口 (万人)"
+  },
+  {
+    "时间": "2006",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 38.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2007",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 37.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2008",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 37.4,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2009",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 36.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2010",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 34.2,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2011",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 34.4,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2012",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 34.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2013",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 35.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2014",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 36.2,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2015",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 37,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2016",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 37.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2017",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 39.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2018",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 40.4,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2019",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 41.5,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2020",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 45.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2021",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 46.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2022",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 46.6,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2023",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 46.5,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2024",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 45.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2025",
+    "对象": "总抚养比",
+    "指标": "抚养比",
+    "数值": 45.1,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "总抚养比 (%)"
+  },
+  {
+    "时间": "2006",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 27.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2007",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 26.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2008",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 26,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2009",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 25.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2010",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2011",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22.1,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2012",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22.2,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2013",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22.2,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2014",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22.5,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2015",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22.6,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2016",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2017",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 23.4,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2018",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 23.7,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2019",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 23.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2020",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 26.2,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2021",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 25.6,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2022",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 24.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2023",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 24,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2024",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 23,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2025",
+    "对象": "少儿抚养比",
+    "指标": "抚养比",
+    "数值": 22,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "少儿抚养比 (%)"
+  },
+  {
+    "时间": "2006",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 11,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2007",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 11.1,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2008",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 11.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2009",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 11.6,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2010",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 11.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2011",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 12.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2012",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 12.7,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2013",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 13.1,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2014",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 13.7,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2015",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 14.3,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2016",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 15,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2017",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 15.9,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2018",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 16.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2019",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 17.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2020",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 19.7,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2021",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 20.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2022",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 21.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2023",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 22.5,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2024",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 22.8,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2025",
+    "对象": "老年抚养比",
+    "指标": "抚养比",
+    "数值": 23.1,
+    "单位": "%",
+    "口径": "全国年龄结构",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "老年抚养比 (%)"
+  },
+  {
+    "时间": "2006",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 12.09,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2007",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 12.1,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2008",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 12.14,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2009",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 11.95,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2010",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 11.9,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2011",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 13.27,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2012",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 14.57,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2013",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 13.03,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2014",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 13.83,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2015",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 11.99,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2016",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 13.57,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2017",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 12.64,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2018",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 10.86,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2019",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 10.41,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2020",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 8.52,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2021",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 7.52,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2022",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 6.77,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2023",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 6.39,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2024",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 6.77,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2025",
+    "对象": "人口出生率",
+    "指标": "人口变动率",
+    "数值": 5.63,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口出生率 (‰)"
+  },
+  {
+    "时间": "2006",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 6.81,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2007",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 6.93,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2008",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.06,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2009",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.08,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2010",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.11,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2011",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.14,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2012",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.13,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2013",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.13,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2014",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.12,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2015",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.07,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2016",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.04,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2017",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.06,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2018",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.08,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2019",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.09,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2020",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.07,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2021",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.18,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2022",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.37,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2023",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.87,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2024",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 7.76,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2025",
+    "对象": "人口死亡率",
+    "指标": "人口变动率",
+    "数值": 8.04,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口死亡率 (‰)"
+  },
+  {
+    "时间": "2006",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 5.28,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2007",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 5.17,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2008",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 5.08,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2009",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 4.87,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2010",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 4.79,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2011",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 6.13,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2012",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 7.43,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2013",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 5.9,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2014",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 6.71,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2015",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 4.93,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2016",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 6.53,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2017",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 5.58,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2018",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 3.78,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2019",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 3.32,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2020",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 1.45,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2021",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": 0.34,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2022",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": -0.6,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2023",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": -1.48,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2024",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": -0.99,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2025",
+    "对象": "人口自然增长率",
+    "指标": "人口变动率",
+    "数值": -2.41,
+    "单位": "‰",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "人口自然增长率 (‰)"
+  },
+  {
+    "时间": "2006",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 76827.2,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2007",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 90638.4,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2008",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 110994.6,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2009",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 128331.3,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2010",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 152083.1,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2011",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 179803.8,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2012",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 205517.3,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2013",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 232252.6,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2014",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 259487.3,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2015",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 286587.8,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2016",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 315806.2,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2017",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 347326.7,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2018",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 377783.1,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2019",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 407253.3,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2020",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 390514.3,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2021",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 438351.9,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2022",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 436448.7,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2023",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 467098,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2024",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 483344.7,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  },
+  {
+    "时间": "2025",
+    "对象": "全国",
+    "指标": "社会消费品零售总额",
+    "数值": 501202.4,
+    "单位": "亿元",
+    "口径": "全国年度",
+    "来源": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/yearData",
+    "原指标": "社会消费品零售总额 (亿元)"
+  }
+]

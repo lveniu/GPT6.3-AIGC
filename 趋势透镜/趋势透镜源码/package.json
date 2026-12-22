@@ -1,0 +1,20 @@
+{
+  "name": "trendlens-local",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && esbuild ui/app.tsx --bundle --minify --target=chrome110 --outdir=static --legal-comments=linked"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0",
+    "echarts": "^6.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  }
+}

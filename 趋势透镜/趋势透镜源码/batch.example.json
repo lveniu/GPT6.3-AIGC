@@ -1,0 +1,5 @@
+[
+  {"preset":"长期增加 · 最近下降","out":"长期增长近期下降.xlsx"},
+  {"preset":"出生率 · 逐年变化","out":"出生率变化.html"},
+  {"dataset":"population","options":{"start":"2015","end":"2025","mode":"delta"},"out":"人口对比.json"}
+]
