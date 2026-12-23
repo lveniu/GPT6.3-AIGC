@@ -1,1 +1,5 @@
 拾迹/拾迹-微信资料搜索.exe
+**/__pycache__/
+*.pyc
+**/node_modules/
+gods-eye-lite/.env

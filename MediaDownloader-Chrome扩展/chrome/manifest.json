@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit / X 视频下载助手",
+  "version": "1.2.0",
+  "description": "下载当前 X 视频、Reddit 帖子视频或 Reddit MP4。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5UfYf/5evY9HGmwmCqwC4hsnQ7engD0h+j4KmhZkHuszwyW9wOqXqPq0UXBTturJ8dTklK9xujVHjARJ752LY5DZ1aUIx7q/xvqo6ziFkCHq+SKBCNW6QEMD2OyomW20Bn3o5kE50T69ZnN72KMuh2MnYeWv/q/Wmb66rCnRkK+Kf2SmVGmLByOJiIlPRiaQqT7g0I75y3P9kKIbWW2tVqZ4FAyxdtGiZSXN9l2t05G4o+aBZeG7jJMnKA8u+0Ao/Tx0jw68GnqkhDkKRTW8mqcrT6bf1hj957IrsXKo7K6YrZZMynGHCzdB0yM9mZs/LGKLOxvA+CLigZ/9jutGvQIDAQAB",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging",
+    "storage",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "path":  "D:\\QcUsers\\Win10\\Administrator\\gpt-6.3应用测试\\MediaDownloader-Chrome扩展\\native\\reddit-media-host.exe",
+    "description":  "Reddit media download",
+    "name":  "local.media_downloader.reddit",
+    "allowed_origins":  [
+                            "chrome-extension://pcgbellleploekphiajchfppjaahbkdc/"
+                        ],
+    "type":  "stdio"
+}
