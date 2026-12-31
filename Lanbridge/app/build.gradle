@@ -1,0 +1,65 @@
+import java.util.zip.GZIPInputStream
+plugins { id 'com.android.application' }
+
+def abis = ['arm64-v8a': 'arm64-v8', 'armeabi-v7a': 'armv7', 'x86_64': 'amd64', 'x86': '386']
+def coreDir = layout.buildDirectory.dir('generated/mihomo')
+def unpackMihomo = tasks.register("unpackMihomo") {
+    inputs.files(fileTree("vendor") { include "*.gz" })
+    outputs.dir(coreDir)
+    doLast {
+        abis.each { abi, arch ->
+            def input = file("vendor/mihomo-android-${arch}-v1.19.36.gz")
+            def dest = coreDir.get().file("${abi}/libmihomo.so").asFile
+            dest.parentFile.mkdirs()
+            new GZIPInputStream(input.newInputStream()).withCloseable { stream ->
+                dest.withOutputStream { out -> out << stream }
+            }
+        }
+    }
+}
+android {
+    namespace "app.lanbridge.mobile"
+    compileSdk 35
+    defaultConfig {
+        applicationId "app.lanbridge.mobile"
+        minSdk 26
+        targetSdk 35
+        versionCode 4
+        versionName "0.2.1"
+        ndk { abiFilters.addAll(abis.keySet()) }
+    }
+    if (System.getenv("LANBRIDGE_STORE")) {
+        signingConfigs {
+            local {
+                storeFile file(System.getenv("LANBRIDGE_STORE"))
+                storePassword System.getenv("LANBRIDGE_PASS")
+                keyAlias "lanbridge"
+                keyPassword System.getenv("LANBRIDGE_PASS")
+            }
+        }
+    }
+    buildFeatures { buildConfig true }
+    buildTypes {
+        release {
+            if (System.getenv("LANBRIDGE_STORE")) signingConfig signingConfigs.local
+            minifyEnabled false
+        }
+    }
+    sourceSets.main.jniLibs.srcDir(coreDir)
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+            keepDebugSymbols += ['**/*.so']
+        }
+        resources.excludes += ['META-INF/versions/**']
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { disable 'SetTextI18n', 'HardcodedText' }
+}
+tasks.named("preBuild") { dependsOn unpackMihomo }
+dependencies {
+    implementation files('vendor/hev-socks5-tunnel-api26.aar', 'vendor/snakeyaml-engine-3.2.jar')
+}

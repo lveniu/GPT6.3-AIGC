@@ -1,0 +1,20 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.jks
+*.keystore
+*.apk
+.native-build/
+
+# Never commit local Clash/Mihomo YAML or signing material
+*.yaml
+*.yml
+*.p12
+*.enc
+*.jks
+*.keystore
+*.apk
+*.aab
+*.log
+work/

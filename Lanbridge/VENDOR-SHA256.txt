@@ -1,0 +1,13 @@
+ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc  app/src/main/assets/geoip.dat
+6e9acfd264b5549e3fd39063150143b22d52f9209002c08c4cb9634ddd211b4c  app/src/main/assets/geoip.metadb
+bec00d6af03846c07318a7c362887d69d08530c4ea14979049138381d24c8ece  app/src/main/assets/geosite.dat
+e96e7d675be533f43e2c5680dc11cabbfa1644b1a24e186b12c749b90b24a98a  app/vendor/hev-socks5-tunnel-api26.aar
+b915c1053c5c55949b6a677507982ec8c55449a54a376ffa3a0d652ef89368c8  app/vendor/mihomo-android-386-v1.19.36.gz
+1a3e608c47c40f4051d5b614c4f678ff12b4b79a00c80c2269eefcb3e75bcf10  app/vendor/mihomo-android-amd64-v1.19.36.gz
+940699606b2e00110db6190615cac44201b7bc58ad3dac9bf5e0466a112782e2  app/vendor/mihomo-android-arm64-v8-v1.19.36.gz
+ed1c3b6199142379de0826dd1b9e2c275662fe5b0769a261370bcd24ffa335a3  app/vendor/mihomo-android-armv7-v1.19.36.gz
+88d816316a19c6e7c48b04dc7374522ad436fa51ab105407e95b991f86d21167  app/vendor/snakeyaml-engine-3.2.jar
+58c608c19b599377d6f65ad7b73da8e75df227b3d1b4f249004abf073ae0184f  third_party/build_tunnel.py
+b62499d9f7a33e66243f17eb07babe96185e4b9321afc35630b78bc23489640f  third_party/hev-socks5-tunnel-2.21.0-full.zip
+f4b287d5d3111d3c065e7b1468b26aa939ac50bf6348d49f8cb875f1d9321ac4  third_party/mihomo-1.19.36.zip
+6b05d61b1000299f06c1bf6762d0c87dcfa7c70d259beffe633078afb23e8a15  third_party/snakeyaml-engine-3.2-sources.jar
